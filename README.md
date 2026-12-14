@@ -26,3 +26,7 @@ Notes on what a Claude Code session (Desktop app, Code tab) inherits from your c
 ## Summary
 
 New connectors and skills added on claude.ai show up in Code automatically. The only manual steps are signing in to connectors and importing any local MCP servers you add later.
+
+## Built with
+
+Researched and written with Claude Code using **Claude Sonnet 5.5** (Anthropic).
